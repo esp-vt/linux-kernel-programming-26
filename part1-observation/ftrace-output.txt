@@ -1,0 +1,1180 @@
+# tracer: nop
+#
+# entries-in-buffer/entries-written: 1168/1168   #P:32
+#
+#                                _-----=> irqs-off/BH-disabled
+#                               / _----=> need-resched
+#                              | / _---=> hardirq/softirq
+#                              || / _--=> preempt-depth
+#                              ||| / _-=> migrate-disable
+#                              |||| /     delay
+#           TASK-PID     CPU#  |||||  TIMESTAMP  FUNCTION
+#              | |         |   |||||     |         |
+          <idle>-0       [011] dNh2.  1301.142604: sched_wakeup: comm=kworker/u128:5 pid=217 prio=120 target_cpu=011
+          <idle>-0       [011] d..2.  1301.142615: sched_switch: prev_comm=swapper/11 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/u128:5 next_pid=217 next_prio=120
+  kworker/u128:5-217     [011] d..2.  1301.142623: sched_switch: prev_comm=kworker/u128:5 prev_pid=217 prev_prio=120 prev_state=I ==> next_comm=swapper/11 next_pid=0 next_prio=120
+ ftrace_sched.sh-31025   [004] d..2.  1301.142760: sched_switch: prev_comm=ftrace_sched.sh prev_pid=31025 prev_prio=120 prev_state=S ==> next_comm=swapper/4 next_pid=0 next_prio=120
+          <idle>-0       [002] dNh2.  1301.142916: sched_wakeup: comm=sudo pid=31023 prio=120 target_cpu=002
+          <idle>-0       [009] d..2.  1301.142922: sched_switch: prev_comm=swapper/9 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=ftrace_sched.sh next_pid=31027 next_prio=120
+          <idle>-0       [002] d..2.  1301.142931: sched_switch: prev_comm=swapper/2 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sudo next_pid=31023 next_prio=120
+            sudo-31023   [002] d..2.  1301.142975: sched_switch: prev_comm=sudo prev_pid=31023 prev_prio=120 prev_state=S ==> next_comm=swapper/2 next_pid=0 next_prio=120
+          <idle>-0       [011] dNh2.  1301.143106: sched_wakeup: comm=kworker/u128:5 pid=217 prio=120 target_cpu=011
+          <idle>-0       [011] d..2.  1301.143123: sched_switch: prev_comm=swapper/11 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/u128:5 next_pid=217 next_prio=120
+  kworker/u128:5-217     [011] d..2.  1301.143140: sched_switch: prev_comm=kworker/u128:5 prev_pid=217 prev_prio=120 prev_state=I ==> next_comm=swapper/11 next_pid=0 next_prio=120
+          <idle>-0       [005] dNh2.  1301.143161: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.143173: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.143222: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1301.143615: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1301.143635: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1301.143650: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+           sleep-31027   [009] d..2.  1301.144123: sched_switch: prev_comm=sleep prev_pid=31027 prev_prio=120 prev_state=S ==> next_comm=swapper/9 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1301.147627: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1301.147644: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1301.147660: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1301.151611: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1301.151630: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1301.151646: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1301.155635: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1301.155653: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1301.155669: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.159281: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.159309: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.159493: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1301.159626: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1301.159645: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1301.159660: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1301.163567: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1301.163586: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1301.163620: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [006] dNs5.  1301.164421: sched_wakeup: comm=kworker/6:1 pid=292 prio=120 target_cpu=006
+          <idle>-0       [006] d..2.  1301.164425: sched_switch: prev_comm=swapper/6 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/6:1 next_pid=292 next_prio=120
+     kworker/6:1-292     [006] d..2.  1301.164432: sched_switch: prev_comm=kworker/6:1 prev_pid=292 prev_prio=120 prev_state=I ==> next_comm=swapper/6 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1301.164614: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1301.164633: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1301.164645: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1301.168561: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1301.168579: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1301.168619: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1301.172608: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1301.172628: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1301.172644: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1301.174613: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1301.174634: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1301.174646: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.178356: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.178384: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.178555: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1301.178583: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1301.178623: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1301.178639: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1301.182579: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1301.182640: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1301.182655: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.198516: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.198545: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.198721: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.218007: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.218040: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.218183: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.236929: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.236963: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.237104: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.256451: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.256485: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.256671: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.276708: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.276741: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.276894: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.296731: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.296765: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.296905: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.315393: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.315426: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.315571: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.335336: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.335370: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.335547: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.353854: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.353887: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.354031: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.373312: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.373346: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.373527: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.392232: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.392266: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.392443: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.412037: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.412071: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.412215: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.430724: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.430758: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.430899: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.449266: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.449299: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.449478: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.468809: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.468842: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.468986: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [026] dNh6.  1301.477025: sched_wakeup: comm=ntpd pid=934 prio=0 target_cpu=026
+          <idle>-0       [026] d..2.  1301.477056: sched_switch: prev_comm=swapper/26 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=ntpd next_pid=934 next_prio=0
+            ntpd-934     [026] d..2.  1301.477108: sched_switch: prev_comm=ntpd prev_pid=934 prev_prio=0 prev_state=S ==> next_comm=swapper/26 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.488465: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.488498: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.488676: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.507470: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.507503: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.507679: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.526516: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.526549: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.526725: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [008] dNh7.  1301.536897: sched_wakeup: comm=systemd-journal pid=527 prio=119 target_cpu=008
+          <idle>-0       [008] d..2.  1301.536927: sched_switch: prev_comm=swapper/8 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=systemd-journal next_pid=527 next_prio=119
+ systemd-journal-527     [008] d..2.  1301.537028: sched_switch: prev_comm=systemd-journal prev_pid=527 prev_prio=119 prev_state=S ==> next_comm=swapper/8 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.545421: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.545455: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.545626: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.565284: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.565317: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.565500: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.585652: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.585688: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.585830: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.604564: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.604635: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.604774: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [026] dNh2.  1301.606472: sched_wakeup: comm=kcompactd0 pid=184 prio=120 target_cpu=026
+          <idle>-0       [026] d..2.  1301.606490: sched_switch: prev_comm=swapper/26 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kcompactd0 next_pid=184 next_prio=120
+      kcompactd0-184     [026] d..2.  1301.606510: sched_switch: prev_comm=kcompactd0 prev_pid=184 prev_prio=120 prev_state=S ==> next_comm=swapper/26 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.623735: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.623768: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.623909: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.643971: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.644004: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.644152: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.662570: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.662641: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.662783: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.682731: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.682764: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.682906: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.701282: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.701315: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.701498: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.720080: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.720113: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.720257: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.738813: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.738846: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.738989: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.758651: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.758684: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.758828: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.777620: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.777654: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.777805: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.797681: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.797714: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.797855: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.816266: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.816300: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.816481: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.835858: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.835891: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.836036: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.855860: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.855893: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.856039: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.874225: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.874258: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.874433: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.894051: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.894085: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.894226: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.913426: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.913460: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.913637: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.932963: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.932997: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.933137: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.952935: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.952969: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.953113: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.971264: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.971297: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.971483: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1301.991154: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1301.991187: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1301.991331: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.011339: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.011373: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.011540: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.029957: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.029991: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.030133: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.048244: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.048277: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.048460: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.068504: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.068537: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.068719: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.088430: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.088464: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.088661: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.106883: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.106916: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.107062: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [026] dNH2.  1302.110453: sched_wakeup: comm=kcompactd0 pid=184 prio=120 target_cpu=026
+          <idle>-0       [026] d..2.  1302.110472: sched_switch: prev_comm=swapper/26 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kcompactd0 next_pid=184 next_prio=120
+      kcompactd0-184     [026] d..2.  1302.110488: sched_switch: prev_comm=kcompactd0 prev_pid=184 prev_prio=120 prev_state=S ==> next_comm=swapper/26 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.126211: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.126245: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.126393: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.144910: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.144943: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.145086: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.165087: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.165120: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.165264: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.183392: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.183425: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.183567: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.202317: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.202350: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.202537: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.221079: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.221113: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.221259: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.241330: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.241363: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.241532: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.260364: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.260424: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.260570: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.280307: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.280340: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.280516: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.300459: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.300492: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.300668: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.320029: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.320063: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.320210: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [006] dNh4.  1302.337015: sched_wakeup: comm=gmain pid=909 prio=120 target_cpu=006
+          <idle>-0       [006] d..2.  1302.337066: sched_switch: prev_comm=swapper/6 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=gmain next_pid=909 next_prio=120
+           gmain-909     [006] d..2.  1302.337141: sched_switch: prev_comm=gmain prev_pid=909 prev_prio=120 prev_state=S ==> next_comm=swapper/6 next_pid=0 next_prio=120
+          <idle>-0       [009] dNh4.  1302.337280: sched_wakeup: comm=gmain pid=901 prio=120 target_cpu=009
+          <idle>-0       [009] d..2.  1302.337316: sched_switch: prev_comm=swapper/9 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=gmain next_pid=901 next_prio=120
+           gmain-901     [009] d..2.  1302.337389: sched_switch: prev_comm=gmain prev_pid=901 prev_prio=120 prev_state=S ==> next_comm=swapper/9 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1302.337651: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1302.337679: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1302.337697: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.339924: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.339958: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.340099: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1302.341623: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1302.341646: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1302.341667: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1302.345620: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1302.345643: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1302.345659: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.359540: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.359569: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.359743: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.378408: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.378442: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.378622: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.396760: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.396794: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.396934: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.415902: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.415935: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.416076: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.434414: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.434447: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.434620: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.454467: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.454501: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.454706: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.474435: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.474468: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.474637: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [026] dNh6.  1302.476958: sched_wakeup: comm=ntpd pid=934 prio=0 target_cpu=026
+          <idle>-0       [026] d..2.  1302.476994: sched_switch: prev_comm=swapper/26 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=ntpd next_pid=934 next_prio=0
+            ntpd-934     [026] d..2.  1302.477048: sched_switch: prev_comm=ntpd prev_pid=934 prev_prio=0 prev_state=S ==> next_comm=swapper/26 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.493050: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.493083: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.493225: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.513358: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.513415: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.513558: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.532805: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.532839: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.532990: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.551868: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.551902: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.552043: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.571691: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.571725: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.571864: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.590337: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.590370: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.590542: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.600865: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.600899: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.601005: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [011] dNh2.  1302.601179: sched_wakeup: comm=kworker/u128:5 pid=217 prio=120 target_cpu=011
+          <idle>-0       [011] d..2.  1302.601207: sched_switch: prev_comm=swapper/11 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/u128:5 next_pid=217 next_prio=120
+  kworker/u128:5-217     [011] d..2.  1302.601233: sched_switch: prev_comm=kworker/u128:5 prev_pid=217 prev_prio=120 prev_state=I ==> next_comm=swapper/11 next_pid=0 next_prio=120
+          <idle>-0       [010] dNh2.  1302.601425: sched_wakeup: comm=sudo pid=14313 prio=120 target_cpu=010
+          <idle>-0       [010] d..2.  1302.601477: sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sudo next_pid=14313 next_prio=120
+            sudo-14313   [010] d..2.  1302.601560: sched_switch: prev_comm=sudo prev_pid=14313 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+          <idle>-0       [011] dNh2.  1302.601748: sched_wakeup: comm=kworker/u128:5 pid=217 prio=120 target_cpu=011
+          <idle>-0       [011] d..2.  1302.601777: sched_switch: prev_comm=swapper/11 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/u128:5 next_pid=217 next_prio=120
+  kworker/u128:5-217     [011] d..2.  1302.601800: sched_switch: prev_comm=kworker/u128:5 prev_pid=217 prev_prio=120 prev_state=I ==> next_comm=swapper/11 next_pid=0 next_prio=120
+          <idle>-0       [001] dNh2.  1302.601970: sched_wakeup: comm=bash pid=14315 prio=120 target_cpu=001
+          <idle>-0       [001] d..2.  1302.602018: sched_switch: prev_comm=swapper/1 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=bash next_pid=14315 next_prio=120
+            bash-14315   [001] d..2.  1302.602112: sched_switch: prev_comm=bash prev_pid=14315 prev_prio=120 prev_state=S ==> next_comm=swapper/1 next_pid=0 next_prio=120
+          <idle>-0       [011] dNh2.  1302.602277: sched_wakeup: comm=kworker/u128:5 pid=217 prio=120 target_cpu=011
+          <idle>-0       [011] d..2.  1302.602305: sched_switch: prev_comm=swapper/11 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/u128:5 next_pid=217 next_prio=120
+  kworker/u128:5-217     [011] d..2.  1302.602326: sched_switch: prev_comm=kworker/u128:5 prev_pid=217 prev_prio=120 prev_state=I ==> next_comm=swapper/11 next_pid=0 next_prio=120
+          <idle>-0       [010] dNh2.  1302.602529: sched_wakeup: comm=sudo pid=14313 prio=120 target_cpu=010
+          <idle>-0       [010] d..2.  1302.602560: sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sudo next_pid=14313 next_prio=120
+            sudo-14313   [010] d..2.  1302.602676: sched_switch: prev_comm=sudo prev_pid=14313 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+          <idle>-0       [011] dNh2.  1302.602836: sched_wakeup: comm=kworker/u128:5 pid=217 prio=120 target_cpu=011
+          <idle>-0       [011] d..2.  1302.602864: sched_switch: prev_comm=swapper/11 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/u128:5 next_pid=217 next_prio=120
+  kworker/u128:5-217     [011] d..2.  1302.602885: sched_switch: prev_comm=kworker/u128:5 prev_pid=217 prev_prio=120 prev_state=I ==> next_comm=swapper/11 next_pid=0 next_prio=120
+          <idle>-0       [005] dNh2.  1302.603054: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.603083: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.603227: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.609113: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.609146: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.609294: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [026] dNH2.  1302.614524: sched_wakeup: comm=kcompactd0 pid=184 prio=120 target_cpu=026
+          <idle>-0       [026] d..2.  1302.614545: sched_switch: prev_comm=swapper/26 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kcompactd0 next_pid=184 next_prio=120
+      kcompactd0-184     [026] d..2.  1302.614562: sched_switch: prev_comm=kcompactd0 prev_pid=184 prev_prio=120 prev_state=S ==> next_comm=swapper/26 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.620910: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.620944: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.621097: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.627637: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.627671: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.627812: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.640527: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.640561: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.640738: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.646282: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.646315: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.646496: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.660683: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.660717: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.660862: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.666611: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.666647: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.666788: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.679192: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.679226: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.679367: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.685235: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.685268: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.685444: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.699263: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.699297: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.699485: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [008] dNs5.  1302.701511: sched_wakeup: comm=kworker/8:0 pid=58 prio=120 target_cpu=008
+          <idle>-0       [008] d..2.  1302.701531: sched_switch: prev_comm=swapper/8 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/8:0 next_pid=58 next_prio=120
+     kworker/8:0-58      [008] d..2.  1302.701548: sched_switch: prev_comm=kworker/8:0 prev_pid=58 prev_prio=120 prev_state=I ==> next_comm=swapper/8 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.705002: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.705035: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.705182: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.719304: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.719337: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.719510: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.724003: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.724036: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.724177: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.739121: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.739155: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.739301: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.743638: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.743671: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.743815: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.758314: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.758347: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.758534: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.763037: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.763070: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.763214: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.777941: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.777974: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.778121: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.781699: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.781733: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.781880: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.797694: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.797728: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.797872: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.801085: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.801119: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.801264: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.817903: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.817937: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.818079: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.820730: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.820757: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.820896: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.836929: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.836963: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.837062: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [011] dNh2.  1302.837226: sched_wakeup: comm=kworker/u128:5 pid=217 prio=120 target_cpu=011
+          <idle>-0       [011] d..2.  1302.837255: sched_switch: prev_comm=swapper/11 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/u128:5 next_pid=217 next_prio=120
+  kworker/u128:5-217     [011] d..2.  1302.837279: sched_switch: prev_comm=kworker/u128:5 prev_pid=217 prev_prio=120 prev_state=I ==> next_comm=swapper/11 next_pid=0 next_prio=120
+          <idle>-0       [010] dNh2.  1302.837477: sched_wakeup: comm=sudo pid=14313 prio=120 target_cpu=010
+          <idle>-0       [010] d..2.  1302.837508: sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sudo next_pid=14313 next_prio=120
+            sudo-14313   [010] d..2.  1302.837658: sched_switch: prev_comm=sudo prev_pid=14313 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+          <idle>-0       [011] dNh2.  1302.837860: sched_wakeup: comm=kworker/u128:5 pid=217 prio=120 target_cpu=011
+          <idle>-0       [011] d..2.  1302.837889: sched_switch: prev_comm=swapper/11 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/u128:5 next_pid=217 next_prio=120
+  kworker/u128:5-217     [011] d..2.  1302.837910: sched_switch: prev_comm=kworker/u128:5 prev_pid=217 prev_prio=120 prev_state=I ==> next_comm=swapper/11 next_pid=0 next_prio=120
+          <idle>-0       [001] dNh2.  1302.838083: sched_wakeup: comm=bash pid=14315 prio=120 target_cpu=001
+          <idle>-0       [001] d..2.  1302.838112: sched_switch: prev_comm=swapper/1 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=bash next_pid=14315 next_prio=120
+          <idle>-0       [011] dNh2.  1302.838320: sched_wakeup: comm=kworker/u128:5 pid=217 prio=120 target_cpu=011
+          <idle>-0       [011] d..2.  1302.838349: sched_switch: prev_comm=swapper/11 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/u128:5 next_pid=217 next_prio=120
+  kworker/u128:5-217     [011] d..2.  1302.838370: sched_switch: prev_comm=kworker/u128:5 prev_pid=217 prev_prio=120 prev_state=I ==> next_comm=swapper/11 next_pid=0 next_prio=120
+          <idle>-0       [010] dNh2.  1302.838548: sched_wakeup: comm=sudo pid=14313 prio=120 target_cpu=010
+          <idle>-0       [010] d..2.  1302.838612: sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sudo next_pid=14313 next_prio=120
+            sudo-14313   [010] d..2.  1302.838672: sched_switch: prev_comm=sudo prev_pid=14313 prev_prio=120 prev_state=D ==> next_comm=swapper/10 next_pid=0 next_prio=120
+          <idle>-0       [002] d..2.  1302.838684: sched_switch: prev_comm=swapper/2 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=bash next_pid=31028 next_prio=120
+          <idle>-0       [011] dNh2.  1302.838833: sched_wakeup: comm=kworker/u128:5 pid=217 prio=120 target_cpu=011
+          <idle>-0       [011] d..2.  1302.838856: sched_switch: prev_comm=swapper/11 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/u128:5 next_pid=217 next_prio=120
+  kworker/u128:5-217     [011] d..2.  1302.838879: sched_switch: prev_comm=kworker/u128:5 prev_pid=217 prev_prio=120 prev_state=I ==> next_comm=swapper/11 next_pid=0 next_prio=120
+            bash-14315   [001] d..2.  1302.839058: sched_switch: prev_comm=bash prev_pid=14315 prev_prio=120 prev_state=S ==> next_comm=swapper/1 next_pid=0 next_prio=120
+          <idle>-0       [010] dNh2.  1302.839088: sched_wakeup: comm=sudo pid=14313 prio=120 target_cpu=010
+          <idle>-0       [003] d..2.  1302.839108: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=bash next_pid=31029 next_prio=120
+          <idle>-0       [010] d..2.  1302.839115: sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sudo next_pid=14313 next_prio=120
+            sudo-14313   [010] d..2.  1302.839187: sched_switch: prev_comm=sudo prev_pid=14313 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+          <idle>-0       [011] dNh2.  1302.839364: sched_wakeup: comm=kworker/u128:5 pid=217 prio=120 target_cpu=011
+          <idle>-0       [011] d..2.  1302.839412: sched_switch: prev_comm=swapper/11 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/u128:5 next_pid=217 next_prio=120
+  kworker/u128:5-217     [011] d..2.  1302.839432: sched_switch: prev_comm=kworker/u128:5 prev_pid=217 prev_prio=120 prev_state=I ==> next_comm=swapper/11 next_pid=0 next_prio=120
+          <idle>-0       [005] dNh2.  1302.839610: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.839639: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+          <idle>-0       [007] dNh2.  1302.839645: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1302.839668: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1302.839685: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+            sshd-1635    [005] d..2.  1302.839777: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.840385: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.840414: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.840558: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+            make-31028   [002] dN.5.  1302.841046: sched_wakeup: comm=migration/2 pid=26 prio=0 target_cpu=002
+            make-31028   [002] d..2.  1302.841052: sched_switch: prev_comm=taskset prev_pid=31028 prev_prio=120 prev_state=R+ ==> next_comm=migration/2 next_pid=26 next_prio=0
+     migration/2-26      [002] d..2.  1302.841083: sched_switch: prev_comm=migration/2 prev_pid=26 prev_prio=0 prev_state=S ==> next_comm=swapper/2 next_pid=0 next_prio=120
+           sleep-31029   [003] d..2.  1302.841170: sched_switch: prev_comm=sleep prev_pid=31029 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          <idle>-0       [000] d..2.  1302.841278: sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=taskset next_pid=31028 next_prio=120
+            make-31028   [000] dNs4.  1302.841423: sched_wakeup: comm=kworker/0:1 pid=10 prio=120 target_cpu=000
+          <idle>-0       [007] dNh2.  1302.843617: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1302.843640: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1302.843659: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+            make-31028   [000] d..2.  1302.844404: sched_switch: prev_comm=make prev_pid=31028 prev_prio=120 prev_state=R ==> next_comm=kworker/0:1 next_pid=10 next_prio=120
+          <idle>-0       [002] dNh2.  1302.844442: sched_wakeup: comm=kworker/2:1 pid=189 prio=120 target_cpu=002
+          <idle>-0       [002] d..2.  1302.844446: sched_switch: prev_comm=swapper/2 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/2:1 next_pid=189 next_prio=120
+     kworker/0:1-10      [000] d..2.  1302.844452: sched_switch: prev_comm=kworker/0:1 prev_pid=10 prev_prio=120 prev_state=I ==> next_comm=make next_pid=31028 next_prio=120
+          <idle>-0       [003] dNh2.  1302.844454: sched_wakeup: comm=kworker/3:1 pid=287 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.  1302.844459: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/3:1 next_pid=287 next_prio=120
+     kworker/2:1-189     [002] d..2.  1302.844461: sched_switch: prev_comm=kworker/2:1 prev_pid=189 prev_prio=120 prev_state=I ==> next_comm=swapper/2 next_pid=0 next_prio=120
+     kworker/3:1-287     [003] d..2.  1302.844473: sched_switch: prev_comm=kworker/3:1 prev_pid=287 prev_prio=120 prev_state=I ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          <idle>-0       [001] dNh2.  1302.844626: sched_wakeup: comm=kworker/1:1 pid=188 prio=120 target_cpu=001
+          <idle>-0       [006] dNh2.  1302.844630: sched_wakeup: comm=kworker/6:1 pid=292 prio=120 target_cpu=006
+          <idle>-0       [004] dNh2.  1302.844631: sched_wakeup: comm=kworker/4:1 pid=286 prio=120 target_cpu=004
+          <idle>-0       [009] dNh2.  1302.844650: sched_wakeup: comm=kworker/9:2 pid=1558 prio=120 target_cpu=009
+          <idle>-0       [001] d..2.  1302.844651: sched_switch: prev_comm=swapper/1 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/1:1 next_pid=188 next_prio=120
+          <idle>-0       [006] d..2.  1302.844653: sched_switch: prev_comm=swapper/6 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/6:1 next_pid=292 next_prio=120
+     kworker/1:1-188     [001] d..2.  1302.844670: sched_switch: prev_comm=kworker/1:1 prev_pid=188 prev_prio=120 prev_state=I ==> next_comm=swapper/1 next_pid=0 next_prio=120
+     kworker/6:1-292     [006] d..2.  1302.844672: sched_switch: prev_comm=kworker/6:1 prev_pid=292 prev_prio=120 prev_state=I ==> next_comm=swapper/6 next_pid=0 next_prio=120
+          <idle>-0       [004] d..2.  1302.844677: sched_switch: prev_comm=swapper/4 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/4:1 next_pid=286 next_prio=120
+          <idle>-0       [009] d..2.  1302.844681: sched_switch: prev_comm=swapper/9 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/9:2 next_pid=1558 next_prio=120
+     kworker/4:1-286     [004] d..2.  1302.844699: sched_switch: prev_comm=kworker/4:1 prev_pid=286 prev_prio=120 prev_state=I ==> next_comm=swapper/4 next_pid=0 next_prio=120
+     kworker/9:2-1558    [009] d..2.  1302.844703: sched_switch: prev_comm=kworker/9:2 prev_pid=1558 prev_prio=120 prev_state=I ==> next_comm=swapper/9 next_pid=0 next_prio=120
+          <idle>-0       [011] dNh2.  1302.845411: sched_wakeup: comm=kworker/u128:5 pid=217 prio=120 target_cpu=011
+          <idle>-0       [011] d..2.  1302.845435: sched_switch: prev_comm=swapper/11 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/u128:5 next_pid=217 next_prio=120
+  kworker/u128:5-217     [011] d..2.  1302.845456: sched_switch: prev_comm=kworker/u128:5 prev_pid=217 prev_prio=120 prev_state=I ==> next_comm=swapper/11 next_pid=0 next_prio=120
+            make-31028   [000] d..2.  1302.845459: sched_switch: prev_comm=make prev_pid=31028 prev_prio=120 prev_state=Z ==> next_comm=swapper/0 next_pid=0 next_prio=120
+          <idle>-0       [001] dNh2.  1302.845647: sched_wakeup: comm=bash pid=14315 prio=120 target_cpu=001
+          <idle>-0       [010] dNh2.  1302.845648: sched_wakeup: comm=sudo pid=14313 prio=120 target_cpu=010
+          <idle>-0       [001] d..2.  1302.845671: sched_switch: prev_comm=swapper/1 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=bash next_pid=14315 next_prio=120
+          <idle>-0       [010] d..2.  1302.845674: sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sudo next_pid=14313 next_prio=120
+            bash-14315   [001] d..2.  1302.845742: sched_switch: prev_comm=bash prev_pid=14315 prev_prio=120 prev_state=S ==> next_comm=swapper/1 next_pid=0 next_prio=120
+            sudo-14313   [010] d..2.  1302.845753: sched_switch: prev_comm=sudo prev_pid=14313 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+          <idle>-0       [011] dNh2.  1302.845931: sched_wakeup: comm=kworker/u128:5 pid=217 prio=120 target_cpu=011
+          <idle>-0       [011] d..2.  1302.845954: sched_switch: prev_comm=swapper/11 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/u128:5 next_pid=217 next_prio=120
+  kworker/u128:5-217     [011] d..2.  1302.845975: sched_switch: prev_comm=kworker/u128:5 prev_pid=217 prev_prio=120 prev_state=I ==> next_comm=swapper/11 next_pid=0 next_prio=120
+          <idle>-0       [005] dNh2.  1302.846149: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.846172: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.846312: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1302.847615: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1302.847638: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1302.847657: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1302.851633: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1302.851657: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1302.851675: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1302.855633: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1302.855656: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1302.855676: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.856038: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.856066: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.856210: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1302.859609: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1302.859632: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1302.859650: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.860154: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.860182: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.860330: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1302.863597: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1302.863621: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1302.863637: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [000] dNs5.  1302.864421: sched_wakeup: comm=kworker/0:1 pid=10 prio=120 target_cpu=000
+          <idle>-0       [000] d..2.  1302.864424: sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/0:1 next_pid=10 next_prio=120
+     kworker/0:1-10      [000] d..2.  1302.864433: sched_switch: prev_comm=kworker/0:1 prev_pid=10 prev_prio=120 prev_state=I ==> next_comm=swapper/0 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1302.864621: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1302.864644: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1302.864659: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1302.868616: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1302.868639: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1302.868657: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1302.872616: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1302.872640: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1302.872656: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1302.874611: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1302.874642: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1302.874657: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.876456: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.876485: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.876665: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1302.878607: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1302.878630: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1302.878648: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.880076: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.880104: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.880247: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [007] dNh2.  1302.882602: sched_wakeup: comm=rcu_preempt pid=15 prio=120 target_cpu=007
+          <idle>-0       [007] d..2.  1302.882626: sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=rcu_preempt next_pid=15 next_prio=120
+     rcu_preempt-15      [007] d..2.  1302.882642: sched_switch: prev_comm=rcu_preempt prev_pid=15 prev_prio=120 prev_state=I ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.895011: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.895039: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.895183: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.899705: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.899740: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.899881: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.914654: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.914688: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.914827: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.918911: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.918945: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.919088: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.933830: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.933865: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.934007: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.937180: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.937213: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.937360: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.953380: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.953414: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.953558: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.955849: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.955882: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.956023: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.973474: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.973507: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.973691: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.975272: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.975305: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.975498: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.993689: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.993722: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1302.993867: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1302.995555: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1302.995620: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1302.995762: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.013181: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.013214: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.013357: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.015425: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.015459: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.015625: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.031838: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.031872: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.032014: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.035376: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.035412: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.035554: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.051052: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.051086: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.051232: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.055253: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.055287: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.055467: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.070141: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.070175: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.070323: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.075194: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.075227: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.075369: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.089626: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.089660: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.089800: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.094875: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.094909: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.095058: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.109692: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.109726: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.109870: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.114310: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.114344: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.114524: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [026] dNh2.  1303.118495: sched_wakeup: comm=kcompactd0 pid=184 prio=120 target_cpu=026
+          <idle>-0       [026] d..2.  1303.118542: sched_switch: prev_comm=swapper/26 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kcompactd0 next_pid=184 next_prio=120
+      kcompactd0-184     [026] d..2.  1303.118558: sched_switch: prev_comm=kcompactd0 prev_pid=184 prev_prio=120 prev_state=S ==> next_comm=swapper/26 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.128851: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.128885: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.129029: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.133029: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.133062: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.133204: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.148689: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.148722: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.148867: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.152939: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.152972: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.153119: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.168136: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.168170: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.168315: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.172171: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.172204: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.172353: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.187818: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.187851: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.188006: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.190690: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.190724: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.190864: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.207557: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.207626: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.207766: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.209750: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.209784: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.209926: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.227209: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.227242: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.227427: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.228343: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.228383: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.228559: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.246882: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.246915: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.247062: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.247966: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.247999: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.248145: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.266313: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.266346: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.266518: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.266640: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.266658: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.266749: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.284934: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.284967: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.285113: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.286932: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.286966: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.287109: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.304410: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.304443: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.304645: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.305702: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.305735: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.305878: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.324107: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.324141: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.324283: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.325684: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.325718: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.325860: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.343097: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.343130: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.343277: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.344239: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.344281: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.344467: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.362118: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.362152: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.362296: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.364448: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.364482: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.364655: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.382107: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.382140: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.382290: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.383028: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.383060: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.383207: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.401138: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.401172: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.401318: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.402849: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.402883: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.403028: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.421212: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.421245: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.421429: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.422892: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.422926: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.423067: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.439820: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.439853: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.439995: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.441921: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.441955: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.442102: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.458276: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.458309: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.458493: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.461798: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.461827: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.461967: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [026] dNh6.  1303.476997: sched_wakeup: comm=ntpd pid=934 prio=0 target_cpu=026
+          <idle>-0       [026] d..2.  1303.477034: sched_switch: prev_comm=swapper/26 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=ntpd next_pid=934 next_prio=0
+            ntpd-934     [026] d..2.  1303.477084: sched_switch: prev_comm=ntpd prev_pid=934 prev_prio=0 prev_state=S ==> next_comm=swapper/26 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.477996: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.478029: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.478173: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.481865: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.481899: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.482041: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.497328: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.497360: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.497527: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.500411: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.500453: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.500620: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.515666: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.515699: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.515845: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.519079: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.519112: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.519258: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.535240: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.535273: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.535459: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.538722: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.538755: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.538901: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.554447: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.554480: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.554658: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.557663: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.557696: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.557833: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.573044: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.573078: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.573220: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.577691: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.577725: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.577867: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.593276: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.593309: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.593485: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.596452: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.596486: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.596669: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.611836: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.611869: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.612017: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.615396: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.615432: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.615611: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [026] dNH2.  1303.622513: sched_wakeup: comm=kcompactd0 pid=184 prio=120 target_cpu=026
+          <idle>-0       [026] d..2.  1303.622534: sched_switch: prev_comm=swapper/26 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kcompactd0 next_pid=184 next_prio=120
+      kcompactd0-184     [026] d..2.  1303.622551: sched_switch: prev_comm=kcompactd0 prev_pid=184 prev_prio=120 prev_state=S ==> next_comm=swapper/26 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.631291: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.631325: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.631500: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.634026: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.634059: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.634202: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.650887: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.650920: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.651065: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.654034: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.654068: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.654211: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.670961: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.670994: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.671142: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.673352: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.673406: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.673552: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.690044: sched_wakeup: comm=sshd pid=2022 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.690078: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=2022 next_prio=120
+            sshd-2022    [005] d..2.  1303.690221: sched_switch: prev_comm=sshd prev_pid=2022 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.693711: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.693745: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.693887: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.713228: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.713262: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.713446: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [001] dNs5.  1303.730500: sched_wakeup: comm=kworker/1:1 pid=188 prio=120 target_cpu=001
+          <idle>-0       [001] d..2.  1303.730520: sched_switch: prev_comm=swapper/1 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/1:1 next_pid=188 next_prio=120
+          <idle>-0       [009] dNs5.  1303.730530: sched_wakeup: comm=kworker/9:2 pid=1558 prio=120 target_cpu=009
+     kworker/1:1-188     [001] d..2.  1303.730538: sched_switch: prev_comm=kworker/1:1 prev_pid=188 prev_prio=120 prev_state=I ==> next_comm=swapper/1 next_pid=0 next_prio=120
+          <idle>-0       [009] d..2.  1303.730551: sched_switch: prev_comm=swapper/9 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/9:2 next_pid=1558 next_prio=120
+     kworker/9:2-1558    [009] d..2.  1303.730608: sched_switch: prev_comm=kworker/9:2 prev_pid=1558 prev_prio=120 prev_state=I ==> next_comm=swapper/9 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.732951: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.732986: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.733135: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.751857: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.751890: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.752041: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.771094: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.771127: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.771269: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.791446: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.791478: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.791652: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.811682: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.811715: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.811859: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.830596: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.830631: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.830774: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [006] dNs5.  1303.832493: sched_wakeup: comm=kworker/6:1 pid=292 prio=120 target_cpu=006
+          <idle>-0       [003] dNs5.  1303.832500: sched_wakeup: comm=kworker/3:1 pid=287 prio=120 target_cpu=003
+          <idle>-0       [002] dNs5.  1303.832502: sched_wakeup: comm=kworker/2:1 pid=189 prio=120 target_cpu=002
+          <idle>-0       [006] d..2.  1303.832522: sched_switch: prev_comm=swapper/6 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/6:1 next_pid=292 next_prio=120
+          <idle>-0       [003] d..2.  1303.832535: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/3:1 next_pid=287 next_prio=120
+          <idle>-0       [002] d..2.  1303.832537: sched_switch: prev_comm=swapper/2 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/2:1 next_pid=189 next_prio=120
+     kworker/6:1-292     [006] d..2.  1303.832538: sched_switch: prev_comm=kworker/6:1 prev_pid=292 prev_prio=120 prev_state=I ==> next_comm=swapper/6 next_pid=0 next_prio=120
+     kworker/3:1-287     [003] d..2.  1303.832555: sched_switch: prev_comm=kworker/3:1 prev_pid=287 prev_prio=120 prev_state=I ==> next_comm=swapper/3 next_pid=0 next_prio=120
+     kworker/2:1-189     [002] d..2.  1303.832557: sched_switch: prev_comm=kworker/2:1 prev_pid=189 prev_prio=120 prev_state=I ==> next_comm=swapper/2 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.850551: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.850618: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.850761: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [000] dNs5.  1303.852507: sched_wakeup: comm=kworker/0:1 pid=10 prio=120 target_cpu=000
+          <idle>-0       [000] d..2.  1303.852547: sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/0:1 next_pid=10 next_prio=120
+     kworker/0:1-10      [000] d..2.  1303.852605: sched_switch: prev_comm=kworker/0:1 prev_pid=10 prev_prio=120 prev_state=I ==> next_comm=swapper/0 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.870277: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.870310: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.870488: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.889704: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.889737: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.889879: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.908525: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.908621: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.908760: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.928969: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.929002: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.929145: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.949345: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.949402: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.949548: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.969882: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.969915: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.970056: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [011] dNH2.  1303.974497: sched_wakeup: comm=kworker/u128:5 pid=217 prio=120 target_cpu=011
+          <idle>-0       [011] d..2.  1303.974527: sched_switch: prev_comm=swapper/11 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/u128:5 next_pid=217 next_prio=120
+  kworker/u128:5-217     [011] d..2.  1303.974552: sched_switch: prev_comm=kworker/u128:5 prev_pid=217 prev_prio=120 prev_state=I ==> next_comm=swapper/11 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1303.989324: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1303.989357: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1303.989542: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.008201: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.008235: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.008409: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.028598: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.028632: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.028773: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.047713: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.047746: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.047890: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.067167: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.067200: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.067345: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [004] dNs5.  1304.069499: sched_wakeup: comm=kworker/4:1 pid=286 prio=120 target_cpu=004
+          <idle>-0       [004] d..2.  1304.069537: sched_switch: prev_comm=swapper/4 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/4:1 next_pid=286 next_prio=120
+     kworker/4:1-286     [004] d..2.  1304.069554: sched_switch: prev_comm=kworker/4:1 prev_pid=286 prev_prio=120 prev_state=I ==> next_comm=swapper/4 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.086090: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.086123: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.086267: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.105466: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.105500: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.105692: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.125905: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.125938: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.126083: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [026] dNh2.  1304.126484: sched_wakeup: comm=kcompactd0 pid=184 prio=120 target_cpu=026
+          <idle>-0       [026] d..2.  1304.126528: sched_switch: prev_comm=swapper/26 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kcompactd0 next_pid=184 next_prio=120
+      kcompactd0-184     [026] d..2.  1304.126544: sched_switch: prev_comm=kcompactd0 prev_pid=184 prev_prio=120 prev_state=S ==> next_comm=swapper/26 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.144667: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.144701: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.144842: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.163688: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.163722: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.163871: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.183531: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.183599: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.183738: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.203655: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.203688: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.203829: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.222713: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.222746: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.222889: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.242611: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.242646: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.242788: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.261257: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.261291: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.261473: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.279977: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.280011: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.280154: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.300025: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.300059: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.300203: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.320422: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.320456: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.320634: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.340660: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.340693: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.340835: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.360154: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.360187: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.360334: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.378709: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.378742: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.378885: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.397510: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.397544: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.397741: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.416362: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.416395: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.416540: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.436383: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.436417: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.436599: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.456450: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.456484: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.456661: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.476498: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.476532: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.476711: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [026] dNh6.  1304.476983: sched_wakeup: comm=ntpd pid=934 prio=0 target_cpu=026
+          <idle>-0       [026] d..2.  1304.477018: sched_switch: prev_comm=swapper/26 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=ntpd next_pid=934 next_prio=0
+            ntpd-934     [026] d..2.  1304.477071: sched_switch: prev_comm=ntpd prev_pid=934 prev_prio=0 prev_state=S ==> next_comm=swapper/26 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.495508: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.495541: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.495728: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.515682: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.515715: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.515851: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.535010: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.535043: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.535185: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.553893: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.553927: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.554068: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.572711: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.572745: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.572893: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.592955: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.592988: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.593134: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.612176: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.612210: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.612350: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [026] dNH2.  1304.630501: sched_wakeup: comm=kcompactd0 pid=184 prio=120 target_cpu=026
+          <idle>-0       [026] d..2.  1304.630522: sched_switch: prev_comm=swapper/26 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kcompactd0 next_pid=184 next_prio=120
+      kcompactd0-184     [026] d..2.  1304.630538: sched_switch: prev_comm=kcompactd0 prev_pid=184 prev_prio=120 prev_state=S ==> next_comm=swapper/26 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.630849: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.630882: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.631024: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.650924: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.650958: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.651099: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.671118: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.671152: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.671291: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.690669: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.690703: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.690844: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.709481: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.709515: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.709698: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.729143: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.729176: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.729319: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.748085: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.748118: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.748261: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.767051: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.767085: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.767230: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.786672: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.786706: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.786846: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.805628: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.805661: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.805801: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.825500: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.825533: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.825712: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.845714: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.845748: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.845892: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [000] dNs5.  1304.846486: sched_wakeup: comm=kworker/0:1 pid=10 prio=120 target_cpu=000
+          <idle>-0       [000] d..2.  1304.846517: sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/0:1 next_pid=10 next_prio=120
+     kworker/0:1-10      [000] d..2.  1304.846541: sched_switch: prev_comm=kworker/0:1 prev_pid=10 prev_prio=120 prev_state=I ==> next_comm=swapper/0 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.865192: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.865225: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.865416: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.884275: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.884309: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.884481: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.903083: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.903116: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.903260: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.921782: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.921815: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.921955: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.940632: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.940667: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.940806: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.960317: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.960352: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.960515: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1304.980719: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1304.980753: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1304.980896: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.000594: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.000629: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.000773: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.020839: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.020873: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.021018: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.040684: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.040717: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.040862: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.060233: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.060266: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.060449: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.080005: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.080038: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.080181: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.099768: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.099802: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.099944: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.118902: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.118935: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.119077: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [026] dNH2.  1305.134512: sched_wakeup: comm=kcompactd0 pid=184 prio=120 target_cpu=026
+          <idle>-0       [026] d..2.  1305.134533: sched_switch: prev_comm=swapper/26 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kcompactd0 next_pid=184 next_prio=120
+      kcompactd0-184     [026] d..2.  1305.134587: sched_switch: prev_comm=kcompactd0 prev_pid=184 prev_prio=120 prev_state=S ==> next_comm=swapper/26 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.138267: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.138301: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.138470: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.157538: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.157604: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.157743: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.177672: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.177707: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.177849: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.197069: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.197102: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.197247: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.216937: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.216971: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.217115: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.236390: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.236424: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.236602: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.255458: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.255492: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.255671: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.274339: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.274400: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.274543: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.292936: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.292969: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.293114: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.312609: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.312645: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.312780: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.332954: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.332987: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.333130: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.352098: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.352132: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.352274: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.371763: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.371798: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.371937: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.392096: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.392129: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.392271: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.411474: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.411507: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.411690: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.430726: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.430760: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.430903: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.450960: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.450993: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.451135: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.471357: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.471391: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.471537: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [026] dNh6.  1305.476945: sched_wakeup: comm=ntpd pid=934 prio=0 target_cpu=026
+          <idle>-0       [026] d..2.  1305.476980: sched_switch: prev_comm=swapper/26 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=ntpd next_pid=934 next_prio=0
+            ntpd-934     [026] d..2.  1305.477031: sched_switch: prev_comm=ntpd prev_pid=934 prev_prio=0 prev_state=S ==> next_comm=swapper/26 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.490958: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.490991: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.491133: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.510610: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.510643: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.510785: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.530445: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.530479: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.530662: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.550308: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.550342: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.550515: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.569612: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.569646: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.569787: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.588893: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.588927: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.589072: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.608983: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.609016: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.609159: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.628195: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.628228: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.628406: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [026] dNH2.  1305.638492: sched_wakeup: comm=kcompactd0 pid=184 prio=120 target_cpu=026
+          <idle>-0       [026] d..2.  1305.638513: sched_switch: prev_comm=swapper/26 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kcompactd0 next_pid=184 next_prio=120
+      kcompactd0-184     [026] d..2.  1305.638529: sched_switch: prev_comm=kcompactd0 prev_pid=184 prev_prio=120 prev_state=S ==> next_comm=swapper/26 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.646907: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.646941: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.647086: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [005] dNs6.  1305.667204: sched_wakeup: comm=sshd pid=1635 prio=120 target_cpu=005
+          <idle>-0       [005] d..2.  1305.667238: sched_switch: prev_comm=swapper/5 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sshd next_pid=1635 next_prio=120
+            sshd-1635    [005] d..2.  1305.667411: sched_switch: prev_comm=sshd prev_pid=1635 prev_prio=120 prev_state=S ==> next_comm=swapper/5 next_pid=0 next_prio=120
+          <idle>-0       [002] dNs5.  1305.878482: sched_wakeup: comm=kworker/2:1 pid=189 prio=120 target_cpu=002
+          <idle>-0       [000] dNs5.  1305.878500: sched_wakeup: comm=kworker/0:1 pid=10 prio=120 target_cpu=000
+          <idle>-0       [002] d..2.  1305.878514: sched_switch: prev_comm=swapper/2 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/2:1 next_pid=189 next_prio=120
+     kworker/2:1-189     [002] d..2.  1305.878530: sched_switch: prev_comm=kworker/2:1 prev_pid=189 prev_prio=120 prev_state=I ==> next_comm=swapper/2 next_pid=0 next_prio=120
+          <idle>-0       [000] d..2.  1305.878538: sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kworker/0:1 next_pid=10 next_prio=120
+     kworker/0:1-10      [000] d..2.  1305.878621: sched_switch: prev_comm=kworker/0:1 prev_pid=10 prev_prio=120 prev_state=I ==> next_comm=swapper/0 next_pid=0 next_prio=120
+          <idle>-0       [026] dNH2.  1306.142484: sched_wakeup: comm=kcompactd0 pid=184 prio=120 target_cpu=026
+          <idle>-0       [026] d..2.  1306.142516: sched_switch: prev_comm=swapper/26 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=kcompactd0 next_pid=184 next_prio=120
+      kcompactd0-184     [026] d..2.  1306.142532: sched_switch: prev_comm=kcompactd0 prev_pid=184 prev_prio=120 prev_state=S ==> next_comm=swapper/26 next_pid=0 next_prio=120
+          <idle>-0       [009] dNh4.  1306.144253: sched_wakeup: comm=sleep pid=31027 prio=120 target_cpu=009
+          <idle>-0       [009] d..2.  1306.144284: sched_switch: prev_comm=swapper/9 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=sleep next_pid=31027 next_prio=120
+           sleep-31027   [009] d..2.  1306.144611: sched_switch: prev_comm=sleep prev_pid=31027 prev_prio=120 prev_state=Z ==> next_comm=swapper/9 next_pid=0 next_prio=120
+          <idle>-0       [004] dNh2.  1306.144771: sched_wakeup: comm=ftrace_sched.sh pid=31025 prio=120 target_cpu=004
+          <idle>-0       [004] d..2.  1306.144818: sched_switch: prev_comm=swapper/4 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=ftrace_sched.sh next_pid=31025 next_prio=120

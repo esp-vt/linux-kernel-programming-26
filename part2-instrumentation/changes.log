@@ -1,0 +1,115 @@
+claude --resume 5d44f3ca-78e8-4db5-8013-c0e77a21d036                                                                                                                                                                   
+  Steps to do now
+
+  1. Rebuild the module
+
+  cd /home/esp/p2-scheduling-esp-vt/part2-instrumentation
+  make
+
+  2. Run the full test suite and save the output
+
+  cd tests
+  sudo bash test_schedmon.sh all | tee ../schedmon-output-all.txt
+  This overwrites your existing schedmon-output-all.txt with fresh results. You should now see the Stage 5 filter WARN flip to PASS.
+
+  3. Capture a clean schedmon-output.txt with a real workload
+
+  The current schedmon-output.txt has WEIGHT=1048576 everywhere (old build, no >> 10). Regenerate it with two competing processes:
+
+  sudo insmod lkp_schedmon.ko
+
+  # Pin two CPU hogs with different nice values to CPU 0
+  taskset -c 0 nice -n 0  bash -c 'while true; do :; done' &
+  PID0=$!
+  taskset -c 0 nice -n 10 bash -c 'while true; do :; done' &
+  PID10=$!
+
+  sleep 15
+
+  # Save the output
+  cat /proc/lkp_schedmon | tee schedmon-output.txt
+
+  kill $PID0 $PID10
+  sudo rmmod lkp_schedmon
+
+  This will show correct WEIGHT (1024 / 110) and meaningful VR_RATE (1.00 / 9.31) for the two processes.
+
+  4. Take screenshots and save them to screenshots/
+
+  You need at least:
+  - Module loaded: sudo insmod lkp_schedmon.ko && lsmod | grep lkp_schedmon
+  - Full proc output: cat /proc/lkp_schedmon
+
+  Save them as screenshots/module-loaded.png and screenshots/proc-output.png.
+
+  ---
+  What to save / where
+
+  ┌───────────────────────────────────────────────┬─────────────────────────────────────┐
+  │                     File                      │            What it needs            │
+  ├───────────────────────────────────────────────┼─────────────────────────────────────┤
+  │ part2-instrumentation/lkp_schedmon.c          │ Already fixed (filter change above) │
+  ├───────────────────────────────────────────────┼─────────────────────────────────────┤
+  │ part2-instrumentation/schedmon-output.txt     │ Regenerate with workload (step 3)   │
+  ├───────────────────────────────────────────────┼─────────────────────────────────────┤
+  │ part2-instrumentation/schedmon-output-all.txt │ Rerun test suite (step 2)           │
+  ├───────────────────────────────────────────────┼─────────────────────────────────────┤
+  │ part2-instrumentation/screenshots/            │ At least 2 screenshots (step 4)     │
+  └───────────────────────────────────────────────┴─────────────────────────────────────┘
+
+  ---
+  Expected test results after rebuild
+
+  ┌──────────────────────────┬──────────────────────────────────────────────┐
+  │         Failure          │              Expected after fix              │
+  ├──────────────────────────┼──────────────────────────────────────────────┤
+  │ Stage 2 CPU_MS ratio     │ Still FAIL (32-CPU VM environment)           │
+  ├──────────────────────────┼──────────────────────────────────────────────┤
+  │ Stage 4 pinned migration │ Still FAIL (32-CPU VM environment)           │
+  ├──────────────────────────┼──────────────────────────────────────────────┤
+  │ Stage 5 reset            │ Still FAIL (test script bug — not your code) │
+  ├──────────────────────────┼──────────────────────────────────────────────┤
+  │ Stage 5 filter           │ PASS (fixed)                                 │
+  └──────────────────────────┴──────────────────────────────────────────────┘
+
+  The 2 environment failures and 1 test-script-bug failure are outside your control. The grader on a 4-CPU VM would see Stage 2 and 4 pass.
+
+❯ Should I reboot the vm with 4-cpus? 
+
+● Yes, I'd recommend it. Here's why:
+
+  The project spec says "at least 4 CPUs" — 4 is actually the sweet spot, not just a minimum. With 32 CPUs:
+  - The load balancer aggressively migrates processes even with taskset
+  - Two "competing" hogs on CPU 0 get separate CPUs and each runs uncontested → Stage 2 ratio fails
+  - Stage 4 pinned-migration flakiness also goes away with fewer CPUs
+
+  With 4 CPUs, two processes pinned to CPU 0 must compete on that one CPU, so the 9.3:1 ratio will show up cleanly.
+
+  Also important: Parts 3 and 4 depend on the same CPU-pinning principle for fairness experiments. You'll get much cleaner data on a 4-CPU VM.
+
+  ---
+  Before you reboot
+
+  Make sure you've saved:
+  1. The fixed lkp_schedmon.c (already done)
+  2. Commit or note your current work so nothing is lost
+
+  How to reboot with 4 CPUs
+
+  If you're using the class-provided QEMU script, find the launch command and change -smp:
+  # Change from whatever it is now to:
+  qemu-system-x86_64 -smp 4 ...
+
+  Or if there's a config file for the VM script, set cores/CPUs to 4 there.
+
+  ---
+  After rebooting with 4 CPUs
+
+  Redo everything fresh:
+  cd part2-instrumentation
+  make
+  cd tests && sudo bash test_schedmon.sh all | tee ../schedmon-output-all.txt
+
+  Expected result: Stage 2 and Stage 4 should now PASS. Stage 5 reset will still fail (test script bug — nothing to do about it), and filter will now PASS with your fix.
+
+claude --resume 695d105c-54d6-4c8f-9dd0-4ac5644b6261                                                                                                                            

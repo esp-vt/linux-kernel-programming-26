@@ -1,0 +1,1 @@
+savedcmd_lkp_schedmon.ko := ld -r -m elf_x86_64 --fatal-warnings -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T /home/esp/linux/scripts/module.lds -o lkp_schedmon.ko lkp_schedmon.o lkp_schedmon.mod.o .module-common.o

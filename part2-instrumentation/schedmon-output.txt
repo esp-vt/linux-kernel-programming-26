@@ -1,0 +1,93 @@
+=== LKP Scheduling Monitor ===
+PID    COMM              SCHED_CNT   CPU_MS AVG_SLICE_US   WEIGHT  VR_RATE   PRIO POLICY
+0      swapper/18            57596   851422        14782     1024     1.00    120 NORMAL
+31489  ntpd                     32    21360       667502     1024     1.00      0 FIFO
+75584  claude               218361     3885           17     1024     1.00    120 NORMAL
+78155  hog_counter            2404     2698         1122     1024     1.00    120 NORMAL
+78148  hog_counter            2399     2697         1124     1024     1.00    120 NORMAL
+78336  hog_counter            2387     2697         1130     1024     1.00    120 NORMAL
+78361  hog_counter            2390     2697         1128     1024     1.00    120 NORMAL
+78162  hog_counter            2381     2696         1132     1024     1.00    120 NORMAL
+78350  hog_counter            2400     2695         1122     1024     1.00    120 NORMAL
+78537  hog_counter            2177     2032          933     1024     1.00    120 NORMAL
+78550  hog_counter            2160     1974          914     1024     1.00    120 NORMAL
+78565  hog_counter            2144     1916          894     1024     1.00    120 NORMAL
+78590  hog_counter             822      745          907     1024     1.00    120 NORMAL
+75589  HeapHelper           120027      699            5     1024     1.00    120 NORMAL
+78384  hog_counter             214      661         3089     1024     1.00    120 NORMAL
+75586  HeapHelper            98279      645            6     1024     1.00    120 NORMAL
+75587  HeapHelper            97899      637            6     1024     1.00    120 NORMAL
+75588  HeapHelper           100164      623            6     1024     1.00    120 NORMAL
+75590  HeapHelper            96097      610            6     1024     1.00    120 NORMAL
+75592  HeapHelper           102945      610            5     1024     1.00    120 NORMAL
+
+=== EEVDF Metrics ===
+PID    COMM                     DEADLINE         VLAG   VOL_SW INVOL_SW TYPE
+0      swapper/18               46055580            0        0    57596 CPU-bound
+31489  ntpd                      1694800            0       32        0 I/O-bound
+75584  claude                 7243529553            0     9499   208862 CPU-bound
+78155  hog_counter          316369671141 316366412706        0     2404 CPU-bound
+78148  hog_counter          316366291132 316366291132        0     2399 CPU-bound
+78336  hog_counter          316368800949 316365335930        0     2387 CPU-bound
+78361  hog_counter          316367222607 316367222607        0     2390 CPU-bound
+78162  hog_counter          316369222414 316366410409        0     2381 CPU-bound
+78350  hog_counter          316369463040 316366467980        0     2400 CPU-bound
+78537  hog_counter          316367002796 316367002796        0     2177 CPU-bound
+78550  hog_counter          316367256086 316367256086        0     2160 CPU-bound
+78565  hog_counter          316367040587 316367040587        0     2144 CPU-bound
+78590  hog_counter          315295993239       -43864        1      821 CPU-bound
+75589  HeapHelper            13561690702            0     7200   112827 CPU-bound
+78384  hog_counter          314332927279       589255        1      213 CPU-bound
+75586  HeapHelper             3885430928            0     5889    92390 CPU-bound
+75587  HeapHelper             8197788801            0     5888    92011 CPU-bound
+75588  HeapHelper             6137086185            0     5879    94285 CPU-bound
+75590  HeapHelper             5256495270            0     5744    90353 CPU-bound
+75592  HeapHelper             3732189901            0     5931    97014 CPU-bound
+
+=== Per-CPU Summary ===
+CPU    CONTEXT_SWITCHES
+0      7191636
+1      112
+2      102461
+3      103787
+4      106046
+5      1385
+6      101844
+7      127227
+8      129
+9      873
+10     101552
+11     104
+12     35
+13     83
+14     32
+15     227918
+16     372
+17     221
+18     122
+19     110
+20     275
+21     20
+22     698
+23     22
+24     108876
+25     26
+26     84
+27     6146
+28     29
+29     257
+30     2316
+31     189
+
+=== Top Migrating Tasks ===
+PID    COMM             MIGRATIONS LAST_CPU UTIL_AVG
+0      swapper/18            54277       15        0
+75586  HeapHelper                1       30       29
+73534  bash                      1       16       21
+78552  bash                      1        0       75
+78554  tr                        1       14        0
+78569  bash                      1        0       53
+78577  bash                      1       11       68
+933    rs:main Q:Reg             1       13        2
+527    systemd-journal           1       16        0
+75585  claude                    1       30        0

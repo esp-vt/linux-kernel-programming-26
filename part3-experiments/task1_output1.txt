@@ -1,0 +1,65 @@
+=== LKP Scheduling Monitor ===
+PID    COMM              SCHED_CNT   CPU_MS AVG_SLICE_US   WEIGHT  VR_RATE   PRIO POLICY
+0      swapper/3              5974   393055        65794     1024     1.00    120 NORMAL
+3979   bash                  17523    20921         1193     1024     1.00    120 NORMAL
+649    ntpd                    120    20631       171926     1024     1.00      0 FIFO
+3980   nice                   2290     6840         2987      335     3.05    125 NORMAL
+3981   taskset                 751     2240         2983      110     9.30    130 NORMAL
+3825   claude                 4486      379           84     1024     1.00    120 NORMAL
+912    sshd                   1475      209          141     1024     1.00    120 NORMAL
+3826   claude                  778       61           79     1024     1.00    120 NORMAL
+3986   HeapHelper             3027       46           15     1024     1.00    120 NORMAL
+3985   HeapHelper             2946       34           11     1024     1.00    120 NORMAL
+3984   HeapHelper             2908       32           11     1024     1.00    120 NORMAL
+4061   vim                      43       31          737     1024     1.00    120 NORMAL
+913    bash                    142       20          142     1024     1.00    120 NORMAL
+3976   sudo                     17       10          639     1024     1.00    120 NORMAL
+3978   sudo                     54        8          148     1024     1.00    120 NORMAL
+3827   HeapHelper              854        7            9     1024     1.00    120 NORMAL
+3829   HeapHelper             1047        7            6     1024     1.00    120 NORMAL
+3828   HeapHelper              657        6           10     1024     1.00    120 NORMAL
+11     kworker/0:1             122        5           42     1024     1.00    120 NORMAL
+75     kworker/u16:6           231        5           21     1024     1.00    120 NORMAL
+
+=== EEVDF Metrics ===
+PID    COMM                     DEADLINE         VLAG   VOL_SW INVOL_SW TYPE
+0      swapper/3                       0            0        0     5974 CPU-bound
+3979   bash                 322143334516       783790        1    17522 CPU-bound
+649    ntpd                      1639372       -88840      120        0 I/O-bound
+3980   nice                 322153629833     -3231849        1     2289 CPU-bound
+3981   taskset              322169882966            0        1      750 CPU-bound
+3825   claude                17621091329            0      619     3867 Mixed
+912    sshd                   1707024800            0     1475        0 I/O-bound
+3826   claude                17896049377            0      778        0 I/O-bound
+3986   HeapHelper            18756832796            0      415     2612 Mixed
+3985   HeapHelper            19134102409            0      408     2538 Mixed
+3984   HeapHelper            17620462953            0      405     2503 Mixed
+4061   vim                  322185355959            0       43        0 I/O-bound
+913    bash                   1746127136            0      142        0 I/O-bound
+3976   sudo                   1557854576            0       14        3 Mixed
+3978   sudo                   1717243769            0       54        0 I/O-bound
+3827   HeapHelper            17556321345            0      104      750 Mixed
+3829   HeapHelper            17556252565            0      102      945 Mixed
+3828   HeapHelper            18449146907            0      111      546 Mixed
+11     kworker/0:1          164819040540            0      122        0 I/O-bound
+75     kworker/u16:6         32901925704            0      231        0 I/O-bound
+
+=== Per-CPU Summary ===
+CPU    CONTEXT_SWITCHES
+0      24949
+1      7836
+2      7387
+3      6468
+
+=== Top Migrating Tasks ===
+PID    COMM             MIGRATIONS LAST_CPU UTIL_AVG
+0      swapper/3              3904        0        0
+3825   claude                   30        1        2
+3826   claude                   15        3        0
+3829   HeapHelper               11        1        0
+3986   HeapHelper               11        2        0
+3828   HeapHelper                9        2        0
+15     rcu_preempt               7        0        0
+43     kcompactd0                6        3        0
+3827   HeapHelper                6        1        0
+912    sshd                      6        2        9

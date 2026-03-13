@@ -1,0 +1,13 @@
+# Part 1: perf bench sched messaging (4 groups, 1000 loops, 32-CPU system)
+benchmark,trial,ctx_switches,cpu_migrations,total_time_s,ctx_switches_per_sec,migrations_per_sec
+perf_bench_sched_messaging,1,92853,20045,0.249,372900,80500
+perf_bench_sched_messaging,2,98621,19367,0.250,394484,77468
+perf_bench_sched_messaging,3,93792,18081,0.234,400821,77269
+# Part 2: Kprobe overhead measured via pipe_latency (10000 iterations, pinned CPU 0)
+condition,trial,avg_us,p99_us,stddev_us
+baseline_no_module,1,13.286,30.945,20.435
+baseline_no_module,2,13.462,29.174,16.993
+baseline_no_module,3,13.442,30.954,21.282
+instrumented_with_kprobe,1,15.854,36.296,25.003
+instrumented_with_kprobe,2,15.840,36.931,21.545
+instrumented_with_kprobe,3,15.997,38.923,23.021

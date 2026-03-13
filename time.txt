@@ -1,9 +1,7 @@
-Task1: 1 hr
-
-Task2: 2 hr
-
-Task3: 6 hr 
-
-Task4: 2 hr
-
-Task5: 2 hr
+Part 1 (Observation):       2 hours
+Part 2 (Instrumentation):   4 hours  
+Part 3 (Experiments):       2 hours 
+Part 4 (Policies):          2 hours 
+Part 5 (sched_ext):         2 hours  
+Part 6 (Reflection):        2 hours
+Total:                       X14 hours 

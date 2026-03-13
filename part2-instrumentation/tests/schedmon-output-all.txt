@@ -1,0 +1,6 @@
+============================================
+  LKP Scheduling Monitor Test Suite
+============================================
+
+--- Stage 1: Foundation ---
+  [0;32mPASS[0m: Module file exists

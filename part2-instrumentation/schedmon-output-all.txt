@@ -1,0 +1,50 @@
+============================================
+  LKP Scheduling Monitor Test Suite
+============================================
+
+--- Stage 1: Foundation ---
+  [0;32mPASS[0m: Module file exists
+  [0;32mPASS[0m: Module loaded successfully
+  [0;32mPASS[0m: dmesg shows load message
+  [0;32mPASS[0m: /proc/lkp_schedmon exists
+  [0;32mPASS[0m: Header '=== LKP Scheduling Monitor ===' present
+  [0;32mPASS[0m: All Stage 1 columns present (PID, COMM, SCHED_CNT, PRIO, POLICY)
+  [0;32mPASS[0m: Stress process (PID 2688) has SCHED_CNT=10 > 0
+  [0;32mPASS[0m: Module unloaded cleanly
+  [0;32mPASS[0m: No oops/panic in dmesg
+
+--- Stage 2: Timing and Fairness ---
+  [0;32mPASS[0m: CPU_MS and AVG_SLICE_US columns present
+  [0;32mPASS[0m: WEIGHT column present
+  [0;32mPASS[0m: VR_RATE column present
+  [0;32mPASS[0m: Nice 0 weight = 1024 (expected 1024)
+  [0;32mPASS[0m: Nice 10 weight = 110 (expected 110)
+  [0;31mFAIL[0m: CPU_MS ratio 9822:10240 = 95% (expected ~930%, outside 30%)
+  [1;33mWARN[0m: AVG_SLICE_US = '427085' (outside expected 100-5000 range)
+
+--- Stage 3: EEVDF Deep Dive ---
+  [0;32mPASS[0m: EEVDF Metrics section present
+  [0;32mPASS[0m: VOL_SW and INVOL_SW columns present
+  [0;32mPASS[0m: CPU hog classified as CPU-bound
+  [0;32mPASS[0m: Sleep loop classified as I/O-bound
+  [0;32mPASS[0m: DEADLINE and VLAG columns present
+  [0;32mPASS[0m: VOL_SW(1) + INVOL_SW(15) = 16 ~ SCHED_CNT(16)
+
+--- Stage 4: Multi-CPU Intelligence ---
+  [0;32mPASS[0m: Per-CPU Summary section present
+  [0;32mPASS[0m: CONTEXT_SWITCHES column in Per-CPU Summary
+  [0;32mPASS[0m: Top Migrating Tasks section present
+  [0;32mPASS[0m: UTIL_AVG column present
+  [0;32mPASS[0m: Pinned process (PID 3750) has 0 migrations
+  [0;32mPASS[0m: At least one process has migrations > 0
+
+--- Stage 5: Interactive Control ---
+  [0;32mPASS[0m: max_display=5 limits output to 5 entries
+  [0;31mFAIL[0m: Reset may not have worked (total SCHED_CNT = 500874109973)
+  [0;32mPASS[0m: Filter shows only PID 3803
+  [0;32mPASS[0m: Filter all restored tracking (17 tasks visible)
+  [0;32mPASS[0m: Module unloaded cleanly after all operations
+
+==============================
+  [0;32mPASS[0m: 30  [0;31mFAIL[0m: 2
+==============================

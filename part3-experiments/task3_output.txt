@@ -1,0 +1,34 @@
+=== EEVDF Slice Scaling Experiment ===
+CPU: 0, Duration per run: 15s
+
+--- Running with 1 task(s) ---
+  Tasks found in module: 1 / 1
+  Avg slice: 536030 us
+  CPU 0 ctx switches: 0 (0/sec)
+  Per-task CPU: 100.0%
+
+--- Running with 2 task(s) ---
+  Tasks found in module: 2 / 2
+  Avg slice: 2662 us
+  CPU 0 ctx switches: 0 (0/sec)
+  Per-task CPU: 50.0%
+
+--- Running with 4 task(s) ---
+  Tasks found in module: 4 / 4
+  Avg slice: 2984 us
+  CPU 0 ctx switches: 0 (0/sec)
+  Per-task CPU: 25.0%
+
+--- Running with 8 task(s) ---
+  Tasks found in module: 8 / 8
+  Avg slice: 2983 us
+  CPU 0 ctx switches: 0 (0/sec)
+  Per-task CPU: 12.5%
+
+Results saved to slice-scaling-results.csv
+
+num_tasks,avg_slice_us,ctx_switches_total,ctx_switches_per_sec,per_task_cpu_pct,sum_exec_runtime_ms,nr_invol_switches
+1,536030,0,0,100.0,0,39
+2,2662,0,0,50.0,0,5037
+4,2984,0,0,25.0,0,5050
+8,2983,0,0,12.5,0,5063

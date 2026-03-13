@@ -1,0 +1,75 @@
+claude --resume d335bc95-c63c-496d-81b1-96e5368666f4                                                                                                                        
+  ⎿  Part 3: EEVDF Fairness Experiments (13 pts)
+
+     Lecture Connection
+     … +77 lines (ctrl+o to expand)
+
+● Now I have a clear picture. Let me also read the existing files:
+
+● Read 2 files (ctrl+o to expand)
+
+● Here's a full summary of what Part 3 requires:
+
+  ---
+  Part 3: EEVDF Fairness Experiments (13 pts)
+
+  Three tasks, all results go into part3-experiments/experiments.md plus three CSV files.
+
+  ---
+  Task 3.1: Nice Value Fairness (5 pts)
+
+  What to do:
+  - Pin 3 CPU-bound processes to CPU 0 with taskset -c 0
+  - Run for 30 seconds with nice values 0, 5, 10 (weights 1024, 335, 110)
+  - Collect sum_exec_runtime from /proc/[pid]/sched + /proc/lkp_schedmon
+  - Save raw data to fairness-results.csv
+
+  Script already exists: run_fairness.sh — just run sudo ./run_fairness.sh
+
+  Answer in experiments.md:
+  1. Fill the table: Nice | Weight | Expected_Share(%) | Measured_Share(%) | Error(%)
+  2. Does measured match theory? Error sources?
+  3. Which process has the fastest-growing vruntime, and why?
+
+  ---
+  Task 3.2: EEVDF Sleeper Fairness (6 pts)
+
+  What to do:
+  - Pin to CPU 0: 1 CPU-bound (yes > /dev/null) + 1 sleeper (sleep 10ms, spin 1ms)
+  - Run 20s, sample /proc/[pid]/sched every 2s
+  - Record se.vruntime, sum_exec_runtime, nr_involuntary_switches
+  - Save to sleeper-results.csv
+
+  Answer in experiments.md:
+  1. Which has lower vruntime — CPU-bound or sleeper? Why?
+  2. Does the sleeper get preempted? Explain via EEVDF eligibility/lag
+  3. How would round-robin treat the sleeper differently?
+
+  ---
+  Task 3.3: EEVDF Slice Scaling (2 pts)
+
+  What to do:
+  - Pin 1, 2, 4, 8 identical CPU-bound processes (all nice 0) to CPU 0
+  - Run 15s each
+  - Record from lkp_schedmon: AVG_SLICE, context switches/sec
+  - Record from /proc/[pid]/sched: nr_involuntary_switches, sum_exec_runtime
+  - Save to slice-scaling-results.csv
+
+  Answer in experiments.md:
+  1. Fill table: Num_Tasks | Avg_Slice(us) | Ctx_Switches/sec | Per-Task_CPU(%)
+  2. Does timeslice decrease with more tasks?
+  3. EEVDF fixed base_slice_ns vs CFS proportional slice — which is more predictable?
+
+  ---
+  Deliverables needed:
+
+  part3-experiments/
+    fairness-results.csv       # Task 3.1 raw data
+    sleeper-results.csv        # Task 3.2 raw data
+    slice-scaling-results.csv  # Task 3.3 raw data
+    experiments.md             # All analysis answers (already exists as skeleton)
+
+  ---
+  Prerequisites: Your lkp_schedmon module from Part 2 must be loaded (insmod lkp_schedmon.ko) before running the experiments, since Tasks 3.1 and 3.3 reference its output.
+
+  Want me to write the shell scripts for Tasks 3.2 and 3.3, or help run the experiments?
